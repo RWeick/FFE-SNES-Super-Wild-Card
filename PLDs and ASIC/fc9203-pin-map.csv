@@ -1,0 +1,101 @@
+asic_pin,symbol_pin,schematic_net,rtl_binding,rtl_direction,notes
+1,~{POR_RESET},/FC9203.~{POR_RESET},por_reset_n,input,Active low physical reset
+2,GND,/GND,,,Power pin; not modeled in RTL
+3,GND,/GND,,,Power pin; not modeled in RTL
+4,GAME_D0,/GAME.D0,game_d[0],inout,game_d_out[0] and game_d_oe are the explicit-I/O helpers
+5,GAME_D1,/GAME.D1,game_d[1],inout,game_d_out[1] and game_d_oe are the explicit-I/O helpers
+6,GAME_D2,/GAME.D2,game_d[2],inout,game_d_out[2] and game_d_oe are the explicit-I/O helpers
+7,GAME_D3,/GAME.D3,game_d[3],inout,game_d_out[3] and game_d_oe are the explicit-I/O helpers
+8,GAME_D4,/GAME.D4,game_d[4],inout,game_d_out[4] and game_d_oe are the explicit-I/O helpers
+9,GAME_D5,/GAME.D5,game_d[5],inout,game_d_out[5] and game_d_oe are the explicit-I/O helpers
+10,GAME_D6,/GAME.D6,game_d[6],inout,game_d_out[6] and game_d_oe are the explicit-I/O helpers
+11,GAME_D7,/GAME.D7,game_d[7],inout,game_d_out[7] and game_d_oe are the explicit-I/O helpers
+12,SNES_~{CART},/SNES.~{CART},snes_cart_n,input,Active low
+13,SNES_~{READ},/SNES.~{READ},snes_read_n,input,Active low
+14,SNES_~{WRITE},/SNES.~{WRITE},snes_write_n,input,Active low
+15,GND,/GND,,,Power pin; not modeled in RTL
+16,SNES_A0,/SNES.A0,snes_a[0],input,
+17,SNES_A1,/SNES.A1,snes_a[1],input,
+18,SNES_A2,/SNES.A2,snes_a[2],input,
+19,SNES_A3,/SNES.A3,snes_a[3],input,
+20,SNES_A4,/SNES.A4,snes_a[4],input,
+21,SNES_A5,/SNES.A5,snes_a[5],input,
+22,SNES_A6,/SNES.A6,snes_a[6],input,
+23,SNES_A7,/SNES.A7,snes_a[7],input,
+24,SNES_A8,/SNES.A8,snes_a[8],input,
+25,SNES_A9,/SNES.A9,snes_a[9],input,
+26,SNES_A10,/SNES.A10,snes_a[10],input,
+27,SNES_A11,/SNES.A11,snes_a[11],input,
+28,SNES_A12,/SNES.A12,snes_a[12],input,
+29,SNES_A13,/SNES.A13,snes_a[13],input,
+30,SNES_A14,/SNES.A14,snes_a[14],input,
+31,DRAM_WINDOW_SELECT,/DRAM.WINDOW_SELECT,dram_window_select,input,
+32,LINEAR_A15,/DRAM.LINEAR_A15,linear_a[0],input,linear_a[0] is A15
+33,LINEAR_A16,/DRAM.LINEAR_A16,linear_a[1],input,linear_a[1] is A16
+34,LINEAR_A17,/DRAM.LINEAR_A17,linear_a[2],input,linear_a[2] is A17
+35,LINEAR_A18,/DRAM.LINEAR_A18,linear_a[3],input,linear_a[3] is A18
+36,LINEAR_A19,/DRAM.LINEAR_A19,linear_a[4],input,linear_a[4] is A19
+37,LINEAR_A20,/DRAM.LINEAR_A20,linear_a[5],input,linear_a[5] is A20
+38,LINEAR_A21,/DRAM.LINEAR_A21,linear_a[6],input,linear_a[6] is A21
+39,SYS01_LOW_OR_HIZ,unconnected-(U8-SYS01_LOW_OR_HIZ-Pad39),p39_out + p39_oe,output,Combine both helpers in a tri-state FPGA I/O buffer; stock-board no-connect
+40,SYSTEM_MODE_MSB,unconnected-(U8-SYSTEM_MODE_MSB-Pad40),p40,output,Stock-board no-connect
+41,VCC,/+5V,,,Power pin; not modeled in RTL
+42,GAME_~{CART},/GAME.~{CART},game_cart_n,output,Active low
+43,BIOS_~{CE},/BIOS.~{CE},bios_ce_n,output,Active low
+44,SRAM_A13_MODE1,/FC9203.SRAM_A13_MODE1,sram_a13_mode1,output,
+45,FDD_~{CS},/FDD.~{CS},fdd_cs_n,output,Active low
+46,NC,unconnected-(U8-NC-Pad46),,,No recovered function; omitted from RTL
+47,GND,/GND,,,Power pin; not modeled in RTL
+48,NC,unconnected-(U8-NC-Pad48),,,No recovered function; omitted from RTL
+49,FDD_SA0,/FDD.SA0,fdd_sa0,output,
+50,FDD_SA1,/FDD.SA1,fdd_sa1,output,
+51,GND,/GND,,,Power pin; not modeled in RTL
+52,GAME_A13,/GAME.A13,game_a[0],output,game_a[0] is A13
+53,GAME_A14,/GAME.A14,game_a[1],output,game_a[1] is A14
+54,AUX_D2_OR_WINDOW,/FC9203.AUX_D2_OR_WINDOW.P54.C22_UNUSED,p54,output,
+55,AUX_D3_OR_A15,/FC9203.AUX_D3_OR_A15.P55.C22_UNUSED,p55,output,
+56,AUX_D4_OR_A16,/FC9203.AUX_D4_OR_A16.P56.C22_UNUSED,p56,output,
+57,AUX_D5_OR_A17,unconnected-(U8-AUX_D5_OR_A17-Pad57),p57,output,Stock-board no-connect
+58,GND,/GND,,,Power pin; not modeled in RTL
+59,AUX_D6_OR_A18,unconnected-(U8-AUX_D6_OR_A18-Pad59),p59,output,Stock-board no-connect
+60,A20_EDGE_TOGGLE,unconnected-(U8-A20_EDGE_TOGGLE-Pad60),p60,output,Stock-board no-connect
+61,DRAM_A0,/DRAM.A0.FC9203,dram_a[0],output,
+62,DRAM_A1,/DRAM.A1.FC9203,dram_a[1],output,
+63,DRAM_A2,/DRAM.A2.FC9203,dram_a[2],output,
+64,DRAM_A3,/DRAM.A3.FC9203,dram_a[3],output,
+65,GND,/GND,,,Power pin; not modeled in RTL
+66,DRAM_A4,/DRAM.A4.FC9203,dram_a[4],output,
+67,DRAM_A5,/DRAM.A5.FC9203,dram_a[5],output,
+68,DRAM_A6,/DRAM.A6.FC9203,dram_a[6],output,
+69,DRAM_A7,/DRAM.A7.FC9203,dram_a[7],output,
+70,DRAM_A8,/DRAM.A8.FC9203,dram_a[8],output,
+71,DRAM_A9,/DRAM.A9.FC9203,dram_a[9],output,
+72,GND,/GND,,,Power pin; not modeled in RTL
+73,DRAM12_~{OE},/DRAM.PAIR12.~{OE},dram_oe_n[0],output,dram_oe_n[0] is pair 12
+74,DRAM56_~{OE},/DRAM.PAIR56.~{OE},dram_oe_n[1],output,dram_oe_n[1] is pair 56
+75,DRAM34_~{OE},/DRAM.PAIR34.~{OE},dram_oe_n[2],output,dram_oe_n[2] is pair 34
+76,DRAM78_~{OE},/DRAM.PAIR78.~{OE},dram_oe_n[3],output,dram_oe_n[3] is pair 78
+77,DRAM12_~{WE},/DRAM.PAIR12.~{WE},dram_we_n[0],output,dram_we_n[0] is pair 12
+78,DRAM56_~{WE},/DRAM.PAIR56.~{WE},dram_we_n[1],output,dram_we_n[1] is pair 56
+79,DRAM34_~{WE},/DRAM.PAIR34.~{WE},dram_we_n[2],output,dram_we_n[2] is pair 34
+80,DRAM78_~{WE},/DRAM.PAIR78.~{WE},dram_we_n[3],output,dram_we_n[3] is pair 78
+81,DRAM_~{RAS},/DRAM.~{RAS},dram_ras_n,output,Active low
+82,BANK1_~{CAS},/DRAM.~{CAS1},bank1_cas_n,output,Active low
+83,BANK2_~{CAS},/DRAM.~{CAS2},bank2_cas_n,output,Active low
+84,DRAM_MAP_MODE21,/C008.D0.DRAM_MAP_MODE21.DB25_ERROR,dram_map_mode21,output,
+85,SRAM_MAP_MODE2,/C008.D1.SRAM_MAP_MODE2.DB25_SELECT,sram_map_mode2,output,
+86,DB25_PAPEROUT,/C008.D2.DB25_PAPEROUT,db25_paperout,output,
+87,DB25_ACK,/C008.D3.DB25_ACK,db25_ack,output,
+88,DB25_~{BUSY},/DB25.~{BUSY},db25_busy_n,output,Active low
+89,VCC,/+5V,,,Power pin; not modeled in RTL
+90,VCC,/+5V,,,Power pin; not modeled in RTL
+91,VCC,/+5V,,,Power pin; not modeled in RTL
+92,DB25_~{STROBE},/DB25.~{STROBE},db25_strobe_n,input,Active low
+93,DB25_D0,/FC9203.DB25.D0,db25_d[0],input,Physical pin is bidirectional; recovered RTL only samples it
+94,DB25_D1,/FC9203.DB25.D1,db25_d[1],input,Physical pin is bidirectional; recovered RTL only samples it
+95,DB25_D2,/FC9203.DB25.D2,db25_d[2],input,Physical pin is bidirectional; recovered RTL only samples it
+96,DB25_D3,/FC9203.DB25.D3,db25_d[3],input,Physical pin is bidirectional; recovered RTL only samples it
+97,DB25_D4,/FC9203.DB25.D4,db25_d[4],input,Physical pin is bidirectional; recovered RTL only samples it
+98,DB25_D5,/FC9203.DB25.D5,db25_d[5],input,Physical pin is bidirectional; recovered RTL only samples it
+99,DB25_D6,/FC9203.DB25.D6,db25_d[6],input,Physical pin is bidirectional; recovered RTL only samples it
+100,DB25_D7,/FC9203.DB25.D7,db25_d[7],input,Physical pin is bidirectional; recovered RTL only samples it
