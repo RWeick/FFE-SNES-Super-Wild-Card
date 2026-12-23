@@ -1,0 +1,31 @@
+PEEL18CV8
+
+
+
+DRAM_MAP_MODE21 SNES_CART_N SNES_A15 SNES_BA0 SNES_BA1 SNES_BA2 SNES_BA3 SNES_BA4 SNES_BA5 GND SNES_BA6 DRAM_WINDOW_SELECT DRAM_LINEAR_A15 DRAM_LINEAR_A16 DRAM_LINEAR_A17 DRAM_LINEAR_A18 DRAM_LINEAR_A19 DRAM_LINEAR_A20 DRAM_LINEAR_A21 VCC
+
+DRAM_LINEAR_A21=/DRAM_MAP_MODE21*SNES_BA6
+                +SNES_BA4*SNES_BA5*SNES_BA6
+DRAM_LINEAR_A20=/DRAM_MAP_MODE21*SNES_BA5
+                +DRAM_MAP_MODE21*SNES_BA4
+DRAM_LINEAR_A19=/DRAM_MAP_MODE21*SNES_BA4
+                +DRAM_MAP_MODE21*SNES_BA3
+DRAM_LINEAR_A18=/DRAM_MAP_MODE21*SNES_BA3
+                +DRAM_MAP_MODE21*SNES_BA2
+DRAM_LINEAR_A17=/DRAM_MAP_MODE21*SNES_BA2
+                +DRAM_MAP_MODE21*SNES_BA1
+DRAM_LINEAR_A16=/DRAM_MAP_MODE21*SNES_BA1
+                +DRAM_MAP_MODE21*SNES_BA0
+DRAM_LINEAR_A15=/DRAM_MAP_MODE21*SNES_BA0
+                +DRAM_MAP_MODE21*SNES_A15
+DRAM_WINDOW_SELECT=DRAM_MAP_MODE21*/SNES_CART_N
+                   +/DRAM_MAP_MODE21*SNES_A15
+
+DESCRIPTION
+
+Original factory U12/C1X PEEL18CV8 logic recovered exhaustively with DuPAL V3.
+All 1024 input vectors were captured in ascending order and again in descending
+order after a target power cycle; the passes were identical and no output was
+high-impedance. Pins 13-18 match the 32-Mbit C1X GAL exactly. Pins 12 and 19
+contain the stock-versus-upgrade differences documented in
+analysis/U12_C1X_original-logic.md.

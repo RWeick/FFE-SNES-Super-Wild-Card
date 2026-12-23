@@ -1,0 +1,24 @@
+PEEL18CV8
+
+
+
+SRAM_MAP_MODE2 SNES_CART_N SNES_A13 SNES_A14 SNES_BA0 SNES_BA1 SNES_BA5 SNES_BA6 GAME_A13 GND GAME_A14 SRAM_A13_MODE1 GAME_DATA_BUFFER_CE_N SRAM_ENABLE_N SRAM_A13 SRAM_A14 FC9203_P54_UNUSED_AT_C22 FC9203_P55_UNUSED_AT_C22 FC9203_P56_UNUSED_AT_C22 VCC
+
+SRAM_A14=/SRAM_MAP_MODE2*GAME_A14
+         +SRAM_MAP_MODE2*SNES_BA1
+SRAM_A13=/SRAM_MAP_MODE2*GAME_A13
+         +SRAM_MAP_MODE2*SNES_BA0
+/SRAM_ENABLE_N=/SRAM_MAP_MODE2*/SRAM_A13_MODE1
+               +SNES_CART_N*SRAM_MAP_MODE2*SNES_A13*SNES_A14*SNES_BA5*/SNES_BA6
+/GAME_DATA_BUFFER_CE_N=/SNES_CART_N
+                       +SNES_A13*SNES_A14*/SNES_BA6
+
+DESCRIPTION
+
+Original factory U13/C22 PEEL18CV8 logic recovered exhaustively with DuPAL V3.
+All 16384 input vectors were captured in ascending order and again in
+descending order after a target power cycle; the passes were identical and no
+output was high-impedance. Pins 13-16 match the 32-Mbit C22 GAL exactly. Stock
+pins 17-19 behave as inputs/Hi-Z and have no influence on any output; the
+capture does not establish the FC9203-side directions. The upgrade changes pin
+17 into DRAM_BANK78_OE_N and rewires pins 18 and 19 for its new gating equation.

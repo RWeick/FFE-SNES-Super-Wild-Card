@@ -1,0 +1,29 @@
+GAL16V8
+
+
+
+SRAM_MAP_MODE2 SNES_CART_N SNES_A13 SNES_A14 SNES_BA0 SNES_BA1 SNES_BA5 SNES_BA6 GAME_A13 GND GAME_A14 SRAM_A13_MODE1 GAME_DATA_BUFFER_CE_N SRAM_ENABLE_N SRAM_A13 SRAM_A14 DRAM_BANK78_OE_N DRAM_BANK78_OE_BASE_N SNES_READ_N VCC
+
+/DRAM_BANK78_OE_N=/DRAM_BANK78_OE_BASE_N
+                    +SRAM_MAP_MODE2*/SNES_READ_N*/SRAM_A13_MODE1
+SRAM_A14=/SRAM_MAP_MODE2*GAME_A14
+         +SRAM_MAP_MODE2*SNES_BA1
+SRAM_A13=/SRAM_MAP_MODE2*GAME_A13
+         +SRAM_MAP_MODE2*SNES_BA0
+/SRAM_ENABLE_N=/SRAM_MAP_MODE2*/SRAM_A13_MODE1
+               +SNES_CART_N*SRAM_MAP_MODE2*SNES_A13*SNES_A14*SNES_BA5*/SNES_BA6
+/GAME_DATA_BUFFER_CE_N=/SNES_CART_N
+                       +SNES_A13*SNES_A14*/SNES_BA6
+
+DESCRIPTION
+
+32-Mbit C22 replacement for U13 on the Motorola-controller board (U6 on the
+Goldstar-controller board). SRAM_MAP_MODE2 is C008 bit 1 and shares the
+physical DB25 SELECT net. Pins 12, 18, and 19 are inputs; pins 13 through 17
+are outputs. Pins 13-16 respectively drive the game-data-buffer /CE, SRAM
+enable, SRAM A13, and SRAM A14 nets shown in the schematic. The 32-Mbit wire
+modification lifts pins 17, 18, and 19: pin 17
+drives memory-board header pin 36, pin 18 samples the FC9203 side of the cut
+header-pin-36 trace, and pin 19 samples SNES /READ at pin 1 of the game-data
+74LS245. Signal names ending in _N are active low; a complemented left-hand
+side therefore describes the condition which asserts that physical output.
